@@ -62,6 +62,10 @@ public sealed class Plugin : IDalamudPlugin, IDisposable
                 static () => new DServiceInitOptions()
                     .Disable<ItemSourceManager>()
                     .Disable<LogMessageManager>()
+                    // FSD never subscribes to status events. The pinned OmenTools hooks
+                    // OnGainStatus with a short signature that upstream had to lengthen for
+                    // client 2026.11.25; a wrong match there would hook an unrelated function.
+                    .Disable<CharacterStatusManager>()
                     .Disable<TargetManager>()
                     .Disable<UseActionManager>());
             omenInitialized = true;
