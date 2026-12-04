@@ -4,7 +4,9 @@
   <PropertyGroup>
     <AssemblyName>NewFolder3</AssemblyName>
     <RootNamespace>NewFolder3</RootNamespace>
-    <Version>0.7.55.24</Version>
+    <!-- Fork builds append two digits to the upstream revision (24 -> 2401) so they never
+         collide with a version number the original author may publish later. -->
+    <Version>0.7.55.2401</Version>
     <Description>Standalone Deep Dungeon FSD host.</Description>
     <IsPackable>false</IsPackable>
     <TargetFramework>net10.0-windows</TargetFramework>
