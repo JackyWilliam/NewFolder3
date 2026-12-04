@@ -19,6 +19,11 @@ evidence upload and telemetry come from a private build profile and are not incl
 
 Compiled against Dalamud CN 15.0.4.2 (FFXIVClientStructs 7.58). Not yet verified in game.
 
+The same package is meant for both the CN and the global client. Checked statically:
+every reference in the package resolves against Dalamud 15.0.4.2 of both regions, and on
+the previous client build (2026.11.03) of both regions the two updated signatures resolve
+to the same functions as the ones they replace.
+
 ## Install
 
 Remove the official NewFolder3 first (both use the same internal name), then install
